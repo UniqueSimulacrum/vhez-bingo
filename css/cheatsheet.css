@@ -1,5 +1,5 @@
 /* Desktop */
-.cheat-sheet {
+.cheatsheet {
     position: fixed;
     top: 0;
     right: 0;
@@ -10,7 +10,7 @@
 
 /* Mobile */
 @media (max-width: 768px) {
-    .cheat-sheet {
+    .cheatsheet {
         inset: 12px;
         width: auto;
         height: auto;
