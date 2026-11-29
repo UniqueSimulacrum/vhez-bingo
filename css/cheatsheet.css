@@ -6,7 +6,7 @@
     width: 320px;
     height: 100vh;
     overflow-y: auto;
-    color: var(--panel)
+    background: var(--panel)
 }
 
 .cheatsheet h2 {
@@ -18,7 +18,7 @@
     list-style-type: none;
 }
 
-.cheathsheet li {
+.cheatsheet li {
     margin-bottom: 0.5em;
 }
 
