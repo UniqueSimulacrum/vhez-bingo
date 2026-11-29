@@ -25,7 +25,8 @@
 }
 
 .cheatsheet h2 {
-    padding-left: 1em;
+    padding: 0;
+    margin: 0
     font-family: "Saira Extra Condensed", sans-serif;
 }
 
