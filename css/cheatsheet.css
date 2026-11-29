@@ -6,7 +6,7 @@
     width: 320px;
     height: 100vh;
     overflow-y: auto;
-    background: var(--panel)
+    background: var(--cheatsheet)
 }
 
 .cheatsheet h2 {
